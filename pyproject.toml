@@ -1,5 +1,5 @@
 [project]
-name = "edgar-sec-mcp"
+name = "iflow-mcp_flothjl_edgar-sec-mcp"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -20,3 +20,6 @@ edgar-sec-mcp = "edgar_sec_mcp:main"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/edgar_sec_mcp"]
